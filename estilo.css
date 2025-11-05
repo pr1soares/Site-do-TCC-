@@ -1,0 +1,234 @@
+
+body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    font-size: 17px;
+    margin: 0;
+    background-color: #000000;
+    color: #e1dddd;
+    text-align: justify;
+
+  
+}
+
+header {
+
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-style: italic; 
+    padding: 2rem 1rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 12px;        /* espaço entre eles */
+    justify-content: center;
+    background-color: #5f5c5c;
+    list-style: none; /* tira bolinhas */
+    padding: 0;
+}
+
+nav ul li a {
+    display: block;
+    background-color:  #5f5c5c;
+    color: #000;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid #484747;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav ul li a:hover {
+    background-color: #ddd;
+    cursor: pointer; /* deixa o mouse em forma de “mãozinha” */
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1.5rem;
+    gap: 1.5rem;
+    background: #979494;
+}
+
+article {
+    flex: 2 1 60%;
+    background-color: rgb(10, 9, 9);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(101, 100, 100, 0.629);
+    
+}
+
+
+img {
+    width: 500px;
+} 
+
+
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1fr; /* 75% conteúdo + 25% lateral */
+    gap: 20px;
+    padding: 20px;
+}
+
+main {
+    background: #1d1d1d;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+aside a {
+    display: block;            /* vira bloquinho clicável */
+    background: #fcf8f8;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #f9fbfd;
+    font-weight: bold;
+    transition: 0.2s;
+    border: 1px solid transparent;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Caixinhas da lateral */
+.card {
+    background: #1b1b1b;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: 1px solid #fdf2f2;
+    box-shadow: #eff1f3;
+}
+
+/* Títulos dos cards */
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* Links como botões */
+.card a {
+    display: block;
+    background: #2b2b2b;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    color: #eff1f3;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+/* Efeito hover */
+.card a:hover {
+    transform: scale(1.03);
+    background: #3b3b3b;
+    cursor: pointer;
+}
+
+/* Ao clicar */
+.card a:active {
+    transform: scale(0.98);
+}
+
+/* Textinhos do autor e referência */
+.card p {
+    font-size: 0.9rem;
+    color: #faf8f8;
+    line-height: 1.3rem;
+}
+
+.card {
+    background-color:#3A3A3A;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.lista-textos {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lista-textos li {
+    background: #3A3A3A;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 7px 0;
+    transition: transform 0.1s ease, background 0.2s;
+}
+
+.lista-textos li:hover {
+    transform: scale(1.03);
+    background: #0d0c0c;
+}
+
+.lista-textos a {
+    color: #edf2f5; 
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lista-textos a:hover {
+    text-decoration: underline;
+}
+
+figure {
+    margin: 35px 0;
+    text-align: center;
+    background: var(--bg-secondary);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    
+}
+
+figcaption {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    margin-top: 12px;
+    font-style: italic;
+    
+}
+.imagens{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+figure{
+    text-align: center;
+}
+.img{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+figure img{
+    text-align:center ;
+}
+.imagens1{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    
+}
+
+figure .imagens1{
+    text-align: center;
+}
+footer {
+    background-color: #3A3A3A;
+    color: rgb(244, 239, 244);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Os Impactos do Uso da Fake News na Formação de Opinião e no Comportamento Político</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Os Impactos do Uso da Fake News na Formação de Opinião e no Comportamento Político</h1>
+    </header>
+  
+    <nav>
+        <ul>
+           
+            <li><a href="Introdução.html">Introdução</a></li>
+            <li><a href="Desenvolvimento.html">Desenvolvimento</a></li>
+            <li><a href="Metodologia.html">Metodologia</a></li>
+            <li><a href="Resultados .html">Resultados e Discussões</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- METODOLOGIA -->
+        <article id="Metodologia">
+            <h3>Metodologia</h3>
+            <p>
+             A metodologia adotada combinou abordagens qualitativas e quantitativas, iniciando com extensa revisão bibliográfica em bases como SciELO e Google Acadêmico. Para demonstrar na prática a facilidade de geração de fake news, desenvolvemos um sistema em Python composto por dois módulos principais: o primeiro módulo utilizou as bibliotecas BeautifulSoup e Requests para realizar web scraping no portal UOL, coletando automaticamente manchetes reais através da identificação de tags HTML específicas como hyperlink e headlineMain__link</p>
+            <p>O segundo módulo, implementado no arquivo chat_ia.py, integrou-se com a API da OpenAI (modelo gpt-3.5-turbo) para transformar as manchetes coletadas em versões falsas e sensacionalistas. Desenvolvemos prompts específicos que contornavam as restrições éticas do ChatGPT, utilizando parâmetros como temperatura 0.8 para aumentar a criatividade das respostas e implementamos tratamento de erros robusto para garantir a continuidade do processo mesmo com possíveis falhas na API..</p>
+            <p>Para validação, elaboramos um questionário com 15 manchetes - sendo 8 falsas (geradas pelo nosso sistema) e 7 verdadeiras - aplicado na região do baixo sul da Bahia. O formulário foi cuidadosamente estruturado com distribuição aleatória das notícias e incluímos questões sobre perfil demográfico, nível de confiança e dificuldade percebida na identificação de fake news, permitindo correlacionar o desempenho real com as percepções dos participantes sobre sua própria capacidade de detectar desinformação.</p>
+        <div class="imagens">
+            <figure>
+                    <img src="processo.jpg" alt="fake news na sociedade">
+                    <figcaption>Figura 2: Codigo e extração das manchestes.</figcaption>
+            </figure>
+            <figure>
+                    <img src="processo 2.jpeg" alt="fake news na sociedade">
+                    <figcaption>Figura 3: Codigo relação com o ChatGPT.</figcaption>
+            </figure>
+         </div>
+        </article>
+
+       
+    </main>
+      
+    <footer>
+        <p>&copy;IFBA, Valença. Todos os direitos reservados.</p>
+        <p>Contato: ifba.valenca@edu.br </p>
+    </footer>
+
+</body>
+</html>
